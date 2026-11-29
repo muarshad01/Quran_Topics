@@ -176,3 +176,8 @@ Woh-darveshi-ke jis-ke-samnay jhukti-hai Fagfoori”
 #### [Maqam-e-Fuqar Kaise Hasil Hota Hai? | SSA Shah](https://www.youtube.com/watch?v=oYN4xOalZkc)
 
 ***
+
+#### [Why Is the Faqeer Tested? | SSA Shah](https://www.youtube.com/watch?v=-xV82vZBIgM)
+* FAQEER apnay doast kay zikr mayn dobah rahta hai.
+
+***

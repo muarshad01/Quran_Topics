@@ -5,7 +5,7 @@
 
 ***
 
-#### [Dajjal Already Born or Yet to Come? The Mystery of Ibn Sayyad & Tamim al-Dari’s Island | Part 1](https://www.youtube.com/watch?v=2h5uzSjCKx0)
+#### [Dajjal Already Born or Yet to Come? The Mystery of Ibn Sayyad & Tamim al-Dari’s Island | Abdul Salam Arif | Part 1](https://www.youtube.com/watch?v=2h5uzSjCKx0)
 
 ***
 

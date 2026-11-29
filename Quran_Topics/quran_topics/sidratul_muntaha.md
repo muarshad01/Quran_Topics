@@ -3,6 +3,10 @@
 
 ***
 
+#### [Is Sidratul Muntaha a Black Hole? Why Even Jibril (AS) Couldn't Go Beyond It](https://www.youtube.com/watch?v=4F1vhc_61P8) - TODO
+
+***
+
 #### [ Sidrat al-Muntaha | Sahil Adeem](https://www.youtube.com/shorts/vW2CmgMHmvI)
 * Gehon Spring
 * Neil River

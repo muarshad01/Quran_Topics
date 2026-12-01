@@ -23,6 +23,9 @@
 3. Ya Baisu
 #### [Bismillah Ke "Baay" Ki Wazahat | SSA Shah](https://www.youtube.com/watch?v=gEEL-fo77lg)
 
+#### [Bismillah ki tafseer | Fehm ul Quran | Allama Talib Jauhari](https://www.youtube.com/watch?v=-8ZNeViFZZ4)
+
+
 ***
 
 #### [Alphabet “TAA - 3”](https://www.youtube.com/watch?v=IxQCTDeW14Q&t=612s)

@@ -3,6 +3,13 @@
 
 ***
 
+#### [How to Truly Trust Allah? | رب پر توکل کیسے رکھیں؟ | SSA Shah](https://www.youtube.com/watch?v=AWHolpo0UtY)
+* It doesn't mean you should stop putting effort.
+* Allah SWT doesn't like lethargic people.
+* Allah SWT love thos who work hard like Mujahids.
+
+***
+
 * [About Reliance Upon Allah](https://sunnah.com/tirmidhi:2344)
 
 ***

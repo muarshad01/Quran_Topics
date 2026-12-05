@@ -22,3 +22,6 @@
 
 #### [I Wish I Hadn't Wasted My Time! | Allama Talib Johari](https://www.youtube.com/watch?v=edWY5_4sHWQ)
 
+
+* __Surah Al-Araf 7/34__: [وَلِكُلِّ أُمَّةٍ أَجَلٌ ۖ فَإِذَا جَآءَ أَجَلُهُمْ لَا يَسْتَأْخِرُونَ سَاعَةً ۖ وَلَا يَسْتَقْدِمُونَ](https://myislam.org/7/34)
+* __Surah Al-Anam 6/2__: [هُوَ ٱلَّذِى خَلَقَكُم مِّن طِينٍ ثُمَّ قَضَىٰٓ أَجَلًا ۖ وَأَجَلٌ مُّسَمًّى عِندَهُۥ ۖ ثُمَّ أَنتُمْ تَمْتَرُونَ](https://quran.com/al-anam/2)

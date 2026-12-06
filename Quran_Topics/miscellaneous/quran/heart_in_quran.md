@@ -12,8 +12,8 @@
 
 #### [Hearts are made barren | اللہ دلوں کو اجاڑ کر ویران کیوں کر دیتا ہے ؟ | Prof ARA](https://www.youtube.com/watch?v=Dia371WQKeA)
 * __Surah Al-Anbiya 21/30__: [أَوَلَمْ يَرَ ٱلَّذِينَ كَفَرُوٓا۟ أَنَّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ كَانَتَا... رَتْقًۭا فَفَتَقْنَـٰهُمَا ۖ... وَجَعَلْنَا مِنَ ٱلْمَآءِ كُلَّ شَىْءٍ حَىٍّ ۖ أَفَلَا يُؤْمِنُونَ](https://quran.com/al-anbya/30)
-* Joined entity (رَتْقًۭا): To be closed up, sealed, sewn together, or fused into a single solid mass.
-* Parted them away ( فَفَتَقْنَاهُمَا): To cleave asunder, split, un-stitch, tear apart, or separate two joined things.
+  * **Joined entity (رَتْقًۭا)**: To be closed up, sealed, sewn together, or fused into a single solid mass.
+  * **Parted them away ( فَفَتَقْنَاهُمَا)***: To cleave asunder, split, un-stitch, tear apart, or separate two joined things.
 * __Surah An-Naml 27/88__: [وَتَرَى ٱلْجِبَالَ تَحْسَبُهَا جَامِدَةًۭ وَهِىَ تَمُرُّ مَرَّ ٱلسَّحَابِ ۚ صُنْعَ ٱللَّهِ ٱلَّذِىٓ أَتْقَنَ كُلَّ شَىْءٍ ۚ إِنَّهُۥ خَبِيرٌۢ بِمَا تَفْعَلُونَ](https://quran.com/27/88)
 
 ***

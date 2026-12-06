@@ -46,6 +46,8 @@
 14. Deceit (Ghish)
 15. Backbiting (Ghibah)
 
+***
+
 1. __Arrogance and conceit (Kibr and Ghurur)__: Considering oneself superior to others and being deluded by one's own perceived importance or deeds.
 2. __Ostentation (Riya')__: Performing good deeds or showing positive traits not for God's sake, but to gain praise, fame, or social status from people.
 3. __Jealousy and envy (Hasad)__: Disliking the blessings that God has bestowed upon others and wishing for their removal.

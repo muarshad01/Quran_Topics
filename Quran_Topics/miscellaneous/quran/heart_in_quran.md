@@ -18,7 +18,6 @@
 
 ***
 
-
 ## Abdullah Bhatti
 
 #### [Apne Masail Khud Kaisay Hal Karen? | Abdullah Bhatti](https://www.youtube.com/watch?v=ndji4YQuzEg)

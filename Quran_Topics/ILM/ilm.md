@@ -1,3 +1,7 @@
+* https://github.com/muarshad01/Quran_Topics/blob/main/images/jahil-ilm.png
+
+***
+
 * Joo bhi Allah say miltay-hayn __KHALOOS-aur-MOHABBAT__ say, unn-kay __ILM-ka-RANG__ juda hoo-jata-hai. -- ARA
 * O Allah SWT, give me ilm of __[Haqeeqat-e-Ashya](https://www.youtube.com/watch?v=BLc75qwDCek).__ -- PUHB
 * Jis ko Rabb nay ilm diya hoo, woh uskoo bayan nahi karta. -- SSA Shah

@@ -1,3 +1,7 @@
+* [Allah ka wajood kia ha | allama Talib Johri](https://www.youtube.com/watch?v=dbiE9k2QPEE)
+
+***
+
 #### [REEL: Ways to Please Allah | SSA](https://www.youtube.com/shorts/-YBeMdn0dE0)
 * A person who __SACRIFICES__, while dealing with other people, in the name of Allah SWT.
 

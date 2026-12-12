@@ -98,7 +98,7 @@ The Prophet ﷺ informed us that Jannah has eight gates, each for a special grou
 
 ***
 
-#### [Allama Talib Johri | New 13 Rajab Jashan-e-Molod-e-Kaaba](https://www.youtube.com/watch?v=UshR_9pWAOw)(https://www.youtube.com/watch?v=UshR_9pWAOw)
+#### [New 13 Rajab Jashan-e-Molod-e-Kaaba | Allama Talib Johri](https://www.youtube.com/watch?v=UshR_9pWAOw)
 
 ***
 

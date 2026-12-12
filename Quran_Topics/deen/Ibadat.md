@@ -178,5 +178,15 @@ Maqam-e-Bandagi De Kar Na Loon Shan-e-Khudawandi
 
 
 
+#### [Shoq Ya Khauf | Allama Talib Joha](https://www.youtube.com/watch?v=APozB8jL2jo)
+* Swab ka Shoq
+* Azab ka Khauf
+* Taqwa: Both Shoq and Khauf
 
+#### Aqal
+1. Jism (Fitrat)
+2. Rooh (Aqal)
+3. Nafas (Khawaish)
+
+***
 

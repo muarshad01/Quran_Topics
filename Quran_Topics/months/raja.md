@@ -32,7 +32,7 @@
 * __15-Rozay__ of Mah-e-Rajab, each one has its own Fazilat
 * One Roza: 30-years of Sawab
 * One Roza: One door of Jahanum is closed
-* Seven Rozas: ALL 7-doors are closed
+* Seven Rozas: ALL 7-doors of Jahannum are closed ([لَهَا سَبْعَةُ أَبْوَٰبٍ لِّكُلِّ بَابٍ مِّنْهُمْ جُزْءٌ مَّقْسُومٌ](https://quran.com/al-hijr/44))
 * One Roza: One door of Jannah is opened
 * Eight Rozas: ALL eight doors of Jannah are opened
 * 3rd Roza of Rajab Reward: __Allah SWT ki Doosti-aur-Qurub hasil hoo-gaya.__

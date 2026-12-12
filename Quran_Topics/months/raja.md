@@ -37,7 +37,7 @@
 * Eight Rozas: ALL eight doors of Jannah are opened
 * 3rd Roza of Rajab Reward: __Allah SWT ki Doosti-aur-Qurub hasil hoo-gaya.__
 * Do Nafili Ibadat this month
-* Will get Allah SWT Rehmat, Karam, Fazal (Fazal-o-Karam)
+* **Will get Allah SWT Rehmat, Karam, Fazal (Fazal-o-Karam)**
 
 ***
 

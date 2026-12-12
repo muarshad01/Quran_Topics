@@ -74,10 +74,10 @@ The Prophet ﷺ informed us that Jannah has eight gates, each for a special grou
   * First Wahi / Nuwabat on 27 Rajab and Monday
   * Birth / Departure of Prophet Muhammad PBUH on Monday
 * __27 Rajab Roza Fazilat__:
-  * `Equivalent to 6-months`
+  * **Equivalent to 6-months**
 * __27 Rajab Night Ibadat__:
-  * Gunahs equivalent to sins of foam-of-seas are forgiven. 
-  * Not only previous-sins are forgiven, but also Allah SWT becomes neghaban-on-sins to be committed for rest-of-life
+  * **Gunnahs equivalent to sins of foam-of-seas are forgiven.**
+  * **Not only previous-sins are forgiven, but also Allah SWT becomes neghaban-on-sins to be committed for rest-of-life.**
   * Meaning, with His Mercy and Rehmat, allah SWT guides the person avoid sins.
   * __After 1/3-night passes ALL angels are gathered around Khana-e-Kabba. Allah SWT asks angels, what do you wish, "They do saifarish of people on earth who are worshipping."__
 * __Angels Pray and do Shifarish__:

@@ -57,7 +57,7 @@ The Prophet ﷺ informed us that Jannah has eight gates, each for a special grou
 1. Baab As-Salaah (Prayer Gate)
 2. Baab Al-Jihad
 3. Baab As-Sadaqah
-4. Baab Ar-Rayyān
+4. Baab Ar-Rayyān (Those who fast!)
 5. Baab Al-Hajj
 6. Baab Al-Kaazimeen al-Ghaiz
 7. Baab Al-Ayman

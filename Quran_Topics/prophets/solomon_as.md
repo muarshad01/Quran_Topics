@@ -156,3 +156,10 @@ https://quran.com/27/38-40
 #### [Hazrat Suleman AS aur Jinnat Ka waqia | Hazrat Suleman AS ki maut | Islamic Story](https://www.youtube.com/watch?v=7Ofi_13-27c)
 
 ***
+
+#### [Badshah Suleiman Ny Tahkte e Belkees Leny Jinn Ko Kiu Nahi Bahja | Allama Talib Hussain Johri](https://www.youtube.com/watch?v=2ow8e03KyLE)
+
+***
+
+
+

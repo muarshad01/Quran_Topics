@@ -56,8 +56,8 @@
 * Real purpose: Witness
 * __Surah Al-Anam 6/19__: [قُلِ ٱللَّهُ ۖ شَهِيدٌۢ بَيْنِى وَبَيْنَكُمْ ۚ](https://www.youtube.com/watch?v=WW3Xoyr94ok)
 * __Surah Al-Asr 103/1__: [وَالْعَصْرِ](https://quran.com/103/1)
-* Asr (الْعَصْرِ) - 
-* Dahar (مِّنَ ٱلدَّهْرِ) -
+  * Asr (الْعَصْرِ) - Past, present, future - serial time
+  * Dahar (ٱلدَّهْرِ) - Fopr full expansion of time word Dahar
 
 ***
 

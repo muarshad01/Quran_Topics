@@ -42,8 +42,8 @@
 
 #### [Quran Ki Qasmein | Hidden Message for You| Irfan-ul-Haq](https://www.youtube.com/watch?v=BiZgg2l98UA)
 * Which things, which people, what methods, what styles, I do like?
-* __Surah Al-Hijr 15/72 (لَعَمْرُكَ)__: [لَعَمْرُكَ ...إِنَّهُمْ لَفِى سَكْرَتِهِمْ يَعْمَهُونَ](https://quran.com/al-hijr/72)
-* __Surah Al-Balad 90/1 (لَا أُقْسِمُ بِهَٰذَا الْبَلَدِ)__: [لَا أُقْسِمُ بِهَٰذَا الْبَلَدِ](https://quran.com/90/1)
+* __Surah Al-Hijr 15/72 (By your Life)__: [لَعَمْرُكَ ...إِنَّهُمْ لَفِى سَكْرَتِهِمْ يَعْمَهُونَ](https://quran.com/al-hijr/72)
+* __Surah Al-Balad 90/1 (Makkah: لَا أُقْسِمُ بِهَٰذَا الْبَلَدِ)__: [لَا أُقْسِمُ بِهَٰذَا الْبَلَدِ](https://quran.com/90/1)
 * __Surah Yaseen 36/2 (وَالْقُرْآنِ الْحَكِيمِ)__: [٢ وَالْقُرْآنِ الْحَكِيمِ](https://quran.com/36/2)
 
 ***
@@ -53,5 +53,13 @@
 ***
 
 #### [Allah ne Quran me Qasmen(قسمیں) kyun khai? Qasam ka matlab!! | Dr Israr Ahemd](https://www.youtube.com/watch?v=WW3Xoyr94ok)
+* Real purpose: Witness
+* __Surah Al-Anam 6/19__: [قُلِ ٱللَّهُ ۖ شَهِيدٌۢ بَيْنِى وَبَيْنَكُمْ ۚ](https://www.youtube.com/watch?v=WW3Xoyr94ok)
+* __Surah Al-Asr 103/1__: [وَالْعَصْرِ](https://quran.com/103/1)
+* Asr (الْعَصْرِ) - 
+* Dahar (مِّنَ ٱلدَّهْرِ) -
 
 ***
+
+
+

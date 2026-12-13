@@ -51,3 +51,7 @@
 #### [Khuda Quran Mein Kis Ki Qasam Kha Raha Hai? | Allama Talib Johri](https://www.youtube.com/watch?v=inRV3nyyObY)
 
 ***
+
+#### [Allah ne Quran me Qasmen(قسمیں) kyun khai? Qasam ka matlab!! | Dr Israr Ahemd](https://www.youtube.com/watch?v=WW3Xoyr94ok)
+
+***

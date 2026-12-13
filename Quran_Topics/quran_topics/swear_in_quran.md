@@ -2,8 +2,8 @@
 
 ***
 
-## Falaa Wa-Rabbika
-* __Surah An-Nisaa 4/65 (فَلَا وَرَبِّكَ)__: [فَلَا وَرَبِّكَ ...لَا يُؤْمِنُونَ حَتَّىٰ يُحَكِّمُوكَ... فِيمَا شَجَرَ بَيْنَهُمْ... ثُمَّ لَا يَجِدُوا۟ فِىٓ أَنفُسِهِمْ حَرَجًۭا ...مِّمَّا قَضَيْتَ ...وَيُسَلِّمُوا۟ تَسْلِيمًۭا](https://quranwbw.com/4/65)
+* __Surah An-Nisaa 4/65 (But no! By your Lord:فَلَا وَرَبِّكَ)__: [فَلَا وَرَبِّكَ ...لَا يُؤْمِنُونَ حَتَّىٰ يُحَكِّمُوكَ... فِيمَا شَجَرَ بَيْنَهُمْ... ثُمَّ لَا يَجِدُوا۟ فِىٓ أَنفُسِهِمْ حَرَجًۭا ...مِّمَّا قَضَيْتَ ...وَيُسَلِّمُوا۟ تَسْلِيمًۭا](https://quranwbw.com/4/65)
+* __Surah Al-Hijr 15/72 (By your Life)__: [لَعَمْرُكَ ...إِنَّهُمْ لَفِى سَكْرَتِهِمْ يَعْمَهُونَ](https://quran.com/al-hijr/72)
 * __Surah Yaseen 36/2__: [By the Wise Quran. ٢ وَالْقُرْآنِ الْحَكِيمِ](https://quran.com/36/2)
 * __Surah As-Saffat 37/1__: [By those ranged in ranks. ١ وَالصَّافَّاتِ صَفًّا](https://quran.com/37/1)
 * __Surah Saad 38/1__: [By the renowned Quran. ١ ص ۚ وَالْقُرْآنِ ذِي الذِّكْرِ](https://quran.com/38/1)
@@ -41,6 +41,8 @@
 ***
 
 #### [Quran Ki Qasmein | Hidden Message for You| Irfan-ul-Haq](https://www.youtube.com/watch?v=BiZgg2l98UA)
+* While things, which people, what methods, what styless, I do like?
+* __Surah Al-Hijr 15/72__: [لَعَمْرُكَ ...إِنَّهُمْ لَفِى سَكْرَتِهِمْ يَعْمَهُونَ](https://quran.com/al-hijr/72)
 
 ***
 

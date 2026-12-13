@@ -21,7 +21,17 @@
 * __Surah Al-Inshiqaq 84/16-19__: [فَلَآ أُقْسِمُ بِٱلشَّفَقِ ١٦...وَٱلَّيْلِ وَمَا وَسَقَ...وَٱلْقَمَرِ إِذَا ٱتَّسَقَ ١٨...لَتَرْكَبُنَّ طَبَقًا عَن طَبَقٍۢ](https://quran.com/84/16-19)
 * __Surah Al-Burooj 85/1__: [By the sky with the constellations. ١ وَالسَّمَاءِ ذَاتِ الْبُرُوجِ](https://quran.com/85/1)
 * __Surah At-Tariq 86/1__: [By the sky and at-Tariq. ١ وَالسَّمَاءِ وَالطَّارِقِ](https://quran.com/86/1)
-* __Surah Al-Fajr 89/1__: [By the daybreak. ١ وَالْفَجْرِ](https://quran.com/89/1)
+
+***
+
+* __Surah Al-Fajr 89/1__: [وَٱلْفَجْرِ](https://quran.com/89/1)
+* __Surah Al-Fajr 89/2__: [وَلَيَالٍ عَشْرٍ](https://quran.com/89/2)
+* __Surah Al-Fajr 89/3__: [وَٱلشَّفْعِ وَٱلْوَتْرِ](https://quran.com/89/3)
+* __Surah Al-Fajr 89/4__: [وَٱلَّيْلِ إِذَا يَسْرِ](https://quran.com/89/4)
+* __Surah Al-Fajr 89/5__: [هَلْ فِى ذَٰلِكَ قَسَمٌ لِّذِى حِجْرٍ](https://quran.com/89/5)
+
+***
+
 * __Surah Al-Balad 90/1__: [ ١ لَا أُقْسِمُ بِهَٰذَا الْبَلَدِ](https://quran.com/90/1)
 * __Surah Ash-Shamas 91/1__: [By the sun and its radiance. ١ وَالشَّمْسِ وَضُحَاهَا](https://quran.com/91/1)
 * __Surah Al-Lail 92/1__: [By the night as it covers. ١ وَاللَّيْلِ إِذَا يَغْشَىٰ](https://quran.com/92/1)

@@ -33,9 +33,20 @@
 ***
 
 * __Surah Al-Balad 90/1__: [ ١ لَا أُقْسِمُ بِهَٰذَا الْبَلَدِ](https://quran.com/90/1)
-* __Surah Ash-Shamas 91/1__: [By the sun and its radiance. ١ وَالشَّمْسِ وَضُحَاهَا](https://quran.com/91/1)
-* __Surah Al-Lail 92/1__: [By the night as it covers. ١ وَاللَّيْلِ إِذَا يَغْشَىٰ](https://quran.com/92/1)
-* __Surah Ad-Duha 93/1__: [By the morning light. ١ وَالضُّحَىٰ](https://quran.com/93/1)
+
+***
+
+* __Surah Ash-Shamas 91/1__: [وَالشَّمْسِ وَضُحَاهَا](https://quran.com/91/1)
+
+***
+
+* __Surah Al-Lail 92/1__: [وَاللَّيْلِ ...إِذَا يَغْشَىٰ](https://quran.com/92/1)
+* __Surah Al-Lail 92/2__: [وَٱلنَّهَارِ ...إِذَا تَجَلَّىٰ](https://quran.com/92/2)
+* __Surah Al-Lail 92/3__: [وَمَا خَلَقَ ٱلذَّكَرَ وَٱلْأُنثَىٰٓ](https://quran.com/92/3)
+
+***
+
+* __Surah Ad-Duha 93/1__: [وَالضُّحَىٰ](https://quran.com/93/1)
 
 ***
 

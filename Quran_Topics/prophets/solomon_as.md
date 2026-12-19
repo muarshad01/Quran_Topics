@@ -161,5 +161,9 @@ https://quran.com/27/38-40
 
 ***
 
+#### [Khuda Ne Hazrat Suleman Nabi or Malak-ul-Maut Ka Naaz Toda | Allama Talib Johri‬](https://www.youtube.com/watch?v=fAHkAaxDQS8)
+
+***
+
 
 

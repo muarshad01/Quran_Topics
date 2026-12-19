@@ -1,3 +1,8 @@
+#### [Respect of Prophet PBUH](https://www.youtube.com/shorts/l2pNP5CyMUQ)
+* __Surah An-Nur 35/63__: [لَّا تَجْعَلُوا۟ دُعَآءَ ٱلرَّسُولِ بَيْنَكُمْ كَدُعَآءِ بَعْضِكُم](https://quran.com/35/63)
+
+***
+
 #### [Nabi ﷺ Par Darood | Allama Talib Johri](https://www.youtube.com/shorts/DF_1WqHdHk4)
 * Nabi, Rasool, Muhammad, Abad
   * Muhammad SAW name at the time of birth

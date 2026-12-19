@@ -165,3 +165,13 @@ flowchart TD
 ## Conclusion
 This narrative establishes fundamental Islamic beliefs about human dignity, free will, divine justice, and the nature of moral struggle. It shows that while evil exists as a test, Allah's protection is always available to those who seek it with sincere devotion. The story of Adam and Iblis forms the theological foundation for understanding human purpose and responsibility in Islamic faith.
 
+***
+
+* [Allah Ko Pta Tha Ablees Adam as Ka Inkaar Kry Ga Farishtou Mein Kiu Bethny Dya | Allama Talib Johri
+](https://www.youtube.com/watch?v=iPaRE7hDXyQ)
+
+***
+
+
+
+

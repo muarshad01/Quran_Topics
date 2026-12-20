@@ -1,4 +1,5 @@
 * https://github.com/muarshad01/Quran_Topics/blob/main/images/jahil-ilm.png
+* https://www.youtube.com/shorts/-rQOM5uaxmM
 
 ***
 

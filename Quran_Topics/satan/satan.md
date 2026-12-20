@@ -2,6 +2,10 @@
 
 ***
 
+#### [Allah Ko Pta Tha Ablees Adam as Ka Inkaar Kry Ga Farishtou Mein Kiu Bethny Dya | Allama Talib Johri](https://www.youtube.com/watch?v=iPaRE7hDXyQ)
+
+***
+
 #### [Satan | SSA Shah](https://www.youtube.com/shorts/vsdfuuuWyvQ)
 * Satan could read Loh-e-Mehfuz
 

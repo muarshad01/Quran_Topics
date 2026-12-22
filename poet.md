@@ -12,6 +12,7 @@
 * __Surah Ya-Sin 36/69__: [وَٱلْقَمَرَ قَدَّرْنَـٰهُ مَنَازِلَ حَتَّىٰ عَادَ كَٱلْعُرْجُونِ ٱلْقَدِيمِ](https://quran.com/36/69)
 * __Surah As-Saffat 37/36__: [وَيَقُولُونَ أَئِنَّا لَتَارِكُوٓا۟ ءَالِهَتِنَا لِشَاعِرٍ مَّجْنُونٍۭ](https://quran.com/37/36)
 * __Surah At-Tur 52/30__: [أَمْ يَقُولُونَ شَاعِرٌ نَّتَرَبَّصُ بِهِۦ رَيْبَ ٱلْمَنُونِ ](https://quran.com/52/30)
+  * Or do they say, “˹He is˺ a poet, for whom we ˹eagerly˺ await an ill-fate!”?
 * __Surah Al-Haqqah 69/41__: [وَمَا هُوَ بِقَوْلِ شَاعِرٍ ۚ قَلِيلًا مَّا تُؤْمِنُونَ](https://quran.com/69/41)
   * It is not the prose of a poet ˹as you claim˺, ˹yet˺ you hardly have any faith.
 

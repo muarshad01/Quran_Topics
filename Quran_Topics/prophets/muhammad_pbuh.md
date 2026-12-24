@@ -689,6 +689,8 @@ https://www.youtube.com/shorts/NG2A7t0eLYY
 
 ***
 
+* __Surah Ad-Duha 93/5 (Muqam-e-Muhammad)__: [وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ](https://quran.com/ad-duhaa)
 
+***
 
 

@@ -1,7 +1,7 @@
 #### Salaam
 1. __Surah Ya-Sin 36/58__: [سَلَـٰمٌ قَوْلًا مِّن رَّبٍّ رَّحِيمٍ]() A word of mercy and reassurance from the Lord.
 2. __Surah As-Saffat 37/79__: [سَلَـٰمٌ عَلَىٰ نُوحٍ فِى ٱلْعَـٰلَمِينَ ]() Peace upon Noah.
-  * __Surah Al-Israa 17/3 (عَبْدًۭا شَكُورًۭا)__: [ذُرِّيَّةَ مَنْ حَمَلْنَا مَعَ نُوحٍ ۚ إِنَّهُۥ كَانَ عَبْدًۭا شَكُورًۭا](https://quran.com/17/3) 
+  * __Surah Al-Israa 17/3 (عَبْدًۭا شَكُورًۭا)__: [ذُرِّيَّةَ مَنْ حَمَلْنَا مَعَ نُوحٍ ۚ... إِنَّهُۥ كَانَ عَبْدًۭا شَكُورًۭا](https://quran.com/17/3) 
 3. __Surah As-Saffat 37/109__: [سَلَـٰمٌ عَلَىٰٓ إِبْرَٰهِيمَ]() Peace upon Abraham.
 * __Surah As-Saffat 37/111__: [إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ](https://quran.com/37/111)
 4. __Surah As-Saffat 37/120__: [سَلَـٰمٌ عَلَىٰ مُوسَىٰ وَهَـٰرُونَ]() Peace upon Moses and Aaron.

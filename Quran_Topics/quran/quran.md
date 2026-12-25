@@ -338,5 +338,12 @@
 * __Surah At-Tariq 86/13__: [إِنَّهُۥ لَقَوْلٌ فَصْلٌ](https://quran.com/86/13)
 * __Surah At-Tariq 86/14__: [وَمَا هُوَ بِٱلْهَزْلِ](https://quran.com/86/14)
 
+***
+
+* __Surah Al-Buruj 85/21__: [بَلْ هُوَ قُرْءَانٌ مَّجِيدٌ](https://quran.com/85/21)
+* __Surah Al-Buruj 85/22__: [فِى لَوْحٍ مَّحْفُوظٍۭ](https://quran.com/85/22)
+
+***
+
 
 

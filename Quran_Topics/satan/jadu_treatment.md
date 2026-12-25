@@ -590,5 +590,5 @@ Tera-Ilaj Nazar-Ke-Siwa Kuch-Aur-Nahin
 
 * https://www.youtube.com/shorts/rh3m8pRkv64
 
-
+* The Devil's First City? Angels, Prophet Sulaiman & Hidden Secrets of Magic | FT Abdul Salam Arif
 

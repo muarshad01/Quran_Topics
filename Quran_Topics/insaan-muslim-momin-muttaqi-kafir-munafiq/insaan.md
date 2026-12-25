@@ -75,6 +75,9 @@
 ***
 
 * __Surah Al-Alaq 96/6 (Exceeds ALL Bounds: لَيَطْغَىٰٓ)__: [كَلَّآ إِنَّ ٱلْإِنسَـٰنَ لَيَطْغَىٰٓ](https://quran.com/96/6)
+  * Most certainly, one exceeds-all-bounds
+* __Surah Al-Alaq 96/7__: [أَن رَّءَاهُ ...ٱسْتَغْنَىٰٓ](https://quran.com/96/7)
+   * Once they think they are self-sufficient.
 
 ***
 

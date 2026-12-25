@@ -13,6 +13,7 @@
 * He is warned of Hellfire (Saqar), which scorches human skin, leaves nothing spared, and is guarded by nineteen angels.
 You can read the full text and Tafsirs for 74:21 online to explore the historical context (Asbab al-Nuzul) in detail.
 
+* Surah Qalam...
 
 ***
 

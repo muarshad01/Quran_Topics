@@ -4,6 +4,11 @@
 
 ***
 
+#### [Benefits of Surah At-Takwir | Mufti Muneer Ahmad Akhoon](https://www.youtube.com/watch?v=1ucDw8IG3Oc)
+* Hidden Jadu is revealed: 21-times for 7-days and then sleep
+
+***
+
 #### [Jadu Ki Nishaniya | SSA Shah](https://www.youtube.com/shorts/kjyit2mfNJs)
 * Waswasa translates to whisperings, intrusive thoughts, evil suggestions, or obsessive doubts
 * Fear

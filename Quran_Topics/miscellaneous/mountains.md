@@ -24,3 +24,11 @@
 
 
 * __Surah An-Naml 27/88 (Mountains: وَهِىَ تَمُرُّ مَرَّ ٱلسَّحَابِ ۚ...صُنْعَ ٱللَّهِ...ٱلَّذِىٓ أَتْقَنَ كُلَّ شَىْءٍ ۚ)__: [وَتَرَى ٱلْجِبَالَ تَحْسَبُهَا جَامِدَةًۭ وَهِىَ تَمُرُّ مَرَّ ٱلسَّحَابِ ۚ صُنْعَ ٱللَّهِ ٱلَّذِىٓ أَتْقَنَ كُلَّ شَىْءٍ ۚ إِنَّهُۥ خَبِيرٌۢ بِمَا تَفْعَلُونَ](https://quran.com/27/88)
+
+***
+
+  * __Surah An-Naba 78/20__: [وَسُيِّرَتِ الْجِبَالُ فَكَانَتْ سَرَابًا](https://quran.com/an-naba/20)
+  * — "And the mountains are set in motion and become a mirage." (Note: The final sukūn on تْ changes to a kasra تِ to connect smoothly with the following alif).
+  * __Surah Ar-Rad 13/31__: [...وَلَوْ أَنَّ قُرْآنًا سُيِّرَتْ بِهِ الْجِبَالُ](https://quran.com/ar-rad/31)
+
+

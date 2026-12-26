@@ -4,6 +4,10 @@
 * Pulsar (Neutron star)
 * Death of a star
 
+<p align="center">
+  <img src="https://github.com/muarshad01/Quran_Topics/blob/main/images/dying_star.png" width="400" height="300" />
+</p>
+
 ***
 
 ## Stars

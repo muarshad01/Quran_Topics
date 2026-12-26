@@ -5,7 +5,7 @@
 ***
 
 #### [Benefits of Surah At-Takwir | Mufti Muneer Ahmad Akhoon](https://www.youtube.com/watch?v=1ucDw8IG3Oc)
-* Hidden Jadu is revealed: 21-times for 7-days and then sleep
+* Hidden Jadu is revealed: 21-times awal/akhir 3-time darood sharif for 7-days and then sleep
 
 ***
 

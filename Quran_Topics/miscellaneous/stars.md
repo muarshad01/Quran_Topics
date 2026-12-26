@@ -1,5 +1,8 @@
 #### [Dying Star by Sahil Adeem | Abdullah bin Abbas RA Explained this 1400y ago | Sahil Adeem](https://www.youtube.com/watch?v=RUESuf5kVQc)
-* Black Hole
+* __Surah At-Takwir 81/1__: [إِذَا ٱلشَّمْسُ ...كُوِّرَتْ](https://quran.com/81/1)
+  * When the sun is put out,
+
+* A **black hole** is a region of spacetime where gravity is so intense that nothing—not even light—can escape once it crosses the boundary
 * A **supernova** is a massive, luminous explosion that ends a star's life — briefly shining brighter than an entire galaxy
 * A **pulsar** is a rapidly spinning, heavily magnetized **neutron star** that sweeps beams of electromagnetic radiation across space like a cosmic lighthouse.
   * [NASA | What is a Pulsar?](https://www.youtube.com/watch?v=gjLk_72V9Bw)

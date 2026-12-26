@@ -1,3 +1,11 @@
+#### [Dying Star by Sahil Adeem | Abdullah bin Abbas RA Explained this 1400y ago | Sahil Adeem](https://www.youtube.com/watch?v=RUESuf5kVQc)
+* Black Hole
+* Supernova
+* Pulsar (Neutron star)
+* Death of a star
+
+***
+
 ## Stars
 * __Surah Al-Anam 6/97__: [وَهُوَ ٱلَّذِى جَعَلَ لَكُمُ ٱلنُّجُومَ ...لِتَهْتَدُوا۟ بِهَا فِى ظُلُمَـٰتِ ٱلْبَرِّ وَٱلْبَحْرِ ۗ... قَدْ فَصَّلْنَا ٱلْـَٔايَـٰتِ لِقَوْمٍۢ يَعْلَمُونَ](https://quran.com/6/97)
 

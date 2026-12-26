@@ -1,8 +1,9 @@
 #### [Dying Star by Sahil Adeem | Abdullah bin Abbas RA Explained this 1400y ago | Sahil Adeem](https://www.youtube.com/watch?v=RUESuf5kVQc)
 * Black Hole
-* Supernova
-* Pulsar (Neutron star)
-* Death of a star
+* A **supernova** is a massive, luminous explosion that ends a star's life — briefly shining brighter than an entire galaxy
+* A **pulsar** is a rapidly spinning, heavily magnetized **neutron star** that sweeps beams of electromagnetic radiation across space like a cosmic lighthouse.
+  * [NASA | What is a Pulsar?](https://www.youtube.com/watch?v=gjLk_72V9Bw)
+* A **star dies** when it runs out of fusible fuel in its core and can no longer push back against its own gravity, collapsing into a **white dwarf, neutron star, or black hole depending on its mass.**
 
 <p align="center">
   <img src="https://github.com/muarshad01/Quran_Topics/blob/main/images/dying_star.png" width="400" height="300" />

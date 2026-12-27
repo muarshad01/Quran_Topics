@@ -1,5 +1,6 @@
 ## TODO
 * https://www.youtube.com/shorts/kYhy05RkUW4
+* [Quran ko Sirf Perhne se sawab milta he](https://www.youtube.com/shorts/UVWj3JbV23E)
 
 ***
 

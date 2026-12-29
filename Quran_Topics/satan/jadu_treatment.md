@@ -597,3 +597,9 @@ Tera-Ilaj Nazar-Ke-Siwa Kuch-Aur-Nahin
 
 * The Devil's First City? Angels, Prophet Sulaiman & Hidden Secrets of Magic | FT Abdul Salam Arif
 
+***
+
+#### [Benefits of Surah Al-Infitar | Mufti Muneer Ahmad Akhoon](https://www.youtube.com/watch?v=j0VoXYyZA9M)
+* To unearth hidden Jadu
+
+***
